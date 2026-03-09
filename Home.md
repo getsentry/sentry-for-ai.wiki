@@ -1,6 +1,7 @@
 **What is sentry-for-ai?**
 
-sentry-for-ai is a plugin that gives AI coding agents expert-level knowledge of Sentry. It works across Claude Code, Cursor, and GitHub Copilot.
+sentry-for-ai is a repo that gives AI coding agents expert-level knowledge of Sentry. 
+It works across Claude Code, Cursor, and GitHub Copilot since most things are Skills based.
 
 **The idea:** When a developer asks their AI assistant to "add Sentry to my Next.js app" or "set up error monitoring", the agent shouldn't have to guess or rely on stale training data. It should have access to current, verified, opinionated setup guides — the same way a senior engineer who's done it 50 times would walk you through it.
 
