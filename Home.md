@@ -17,6 +17,8 @@ The skills are designed to be consumed by any AI coding tool that supports the [
 
 **Why this matters:** Sentry SDK setup is deceptively complex. There are dozens of config options, framework-specific middleware, source map upload pipelines, and feature flags that change across versions. Getting it wrong means silent failures — events that never arrive, stack traces that show minified code, performance data that's missing. Skills encode the right way to do it so every developer gets a production-grade setup on the first try, regardless of which AI tool they use.
 
+**When should you use the skills?:** For really any SDK (Sentry) related tasks. While the skills are optimized for helping people onboard, they are equally as effective with helping updating/improving peoples instrumentation.
+
 **Links**
 - [sentry-for-ai repo](https://github.com/getsentry/sentry-for-ai)
 - [README](https://github.com/getsentry/sentry-for-ai/blob/main/README.md) — installation and usage
